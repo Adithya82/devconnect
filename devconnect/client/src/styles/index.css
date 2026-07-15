@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0B0F19;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  /* Custom glassmorphism scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0F19;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1F2A45;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #38BDF8;
+  }
+}
+
+/* Premium micro-interactions and styling helper classes */
+.glass-panel {
+  background: rgba(21, 29, 48, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(31, 42, 69, 0.5);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #38BDF8 0%, #6366F1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-btn {
+  background: linear-gradient(135deg, #0EA5E9 0%, #4F46E5 100%);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gradient-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* Kanban specific Drag and Drop styles */
+.kanban-column {
+  background: rgba(21, 29, 48, 0.4);
+  border: 1px solid rgba(31, 42, 69, 0.3);
+}
+
+.dragging {
+  opacity: 0.5;
+  transform: scale(0.98);
+}
